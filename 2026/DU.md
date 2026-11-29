@@ -66,3 +66,7 @@ Hodnocení: Hodnotit se bude funkčnost, správné použití TypeScriptu a čist
 ### Pro doplnění znalostí
 
 - https://www.youtube.com/watch?v=91TIUURx5JM
+
+## Návrhové vzory
+
+- https://refactoring.guru/design-patterns
