@@ -70,3 +70,25 @@ Hodnocení: Hodnotit se bude funkčnost, správné použití TypeScriptu a čist
 ## Návrhové vzory
 
 - https://refactoring.guru/design-patterns
+
+### Samostatná klasifikovaná práce
+
+Zadání: Nákupní seznam v Reactu
+
+Vytvoř jednoduchou aplikaci, ve které si uživatel může sestavit nákupní seznam a označit, co už nakoupil. Cílem je procvičit si useState, práci s formulářem a vykreslování seznamu v Reactu.
+
+Požadavky
+
+1. Přidání položky: Uživatel napíše název do textového pole a klikne na „Přidat“ nebo stiskne Enter. Po přidání se pole vymaže. Prázdný název ani samotné mezery nelze přidat.
+2. Označení položky: Každá položka má zaškrtávací políčko. Nakoupená položka se zobrazí přeškrtnutá. Zrušením zaškrtnutí se vrátí do původního stavu.
+3. Smazání položky: Vedle každé položky je tlačítko „Smazat“.
+4. Přehled: Pod seznamem zobraz například „Nakoupeno 2 z 5 položek“. Pokud je seznam prázdný, zobraz zprávu „Nákupní seznam je prázdný“.
+
+Technické podmínky
+
+- Pomocí useState uchovávej rozepsaný název a pole položek. Každá položka má unikátní ID, název a příznak, zda je nakoupená.
+- Seznam vykresli pomocí map() a jako key použij ID položky.
+- Počet nakoupených položek odvoď ze seznamu; neukládej ho do samostatného stavu.
+- Backend ani ukládání po obnovení stránky nejsou potřeba.
+
+Bonus: Přidej filtr „Vše / Zbývá koupit / Nakoupeno“. Vybraný filtr uchovávej v dalším useState.
